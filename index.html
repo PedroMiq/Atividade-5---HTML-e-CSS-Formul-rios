@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário</title>
+    
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f9;
+            padding: 20px;
+        }
+
+        form {
+            max-width: 400px;
+            margin: auto;
+            background: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        label {
+            display: block;
+            margin-top: 15px;
+            font-weight: bold;
+        }
+
+        .inline {
+            display: inline;
+            font-weight: normal;
+            margin-right: 10px;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            box-sizing: border-box;
+        }
+
+        input[type="radio"], input[type="checkbox"] {
+            width: auto;
+            margin-top: 15px;
+        }
+
+        input:focus, select:focus, textarea:focus {
+            border-color: #ed7d31;
+            outline: none;
+        }
+
+        input[type="submit"] {
+            background-color: #ed7d31;
+            color: white;
+            border: none;
+            cursor: pointer;
+            margin-top: 20px;
+            font-weight: bold;
+        }
+
+        input[type="submit"]:hover {
+            background-color: #d16b27;
+        }
+    </style>
+</head>
+<body>
+
+    <form>
+        <label for="nome">Nome:</label>
+        <input type="text" id="nome" name="nome" required>
+
+        <label for="email">E-mail:</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="senha">Senha:</label>
+        <input type="password" id="senha" name="senha" required>
+
+        <label for="data">Data de nascimento:</label>
+        <input type="date" id="data" name="data" required>
+
+        <label for="curso">Curso:</label>
+        <select id="curso" name="curso" required>
+            <option value="html">HTML e CSS</option>
+            <option value="js">JavaScript</option>
+        </select>
+
+        <label>Sexo:</label>
+        <input type="radio" id="masc" name="sexo" value="M">
+        <label for="masc" class="inline">Masculino</label>
+        <input type="radio" id="fem" name="sexo" value="F">
+        <label for="fem" class="inline">Feminino</label>
+
+        <label>Interesses:</label>
+        <input type="checkbox" id="front" name="int">
+        <label for="front" class="inline">Front-end</label>
+        <input type="checkbox" id="back" name="int">
+        <label for="back" class="inline">Back-end</label>
+
+        <label for="comentarios">Comentários:</label>
+        <textarea id="comentarios" name="comentarios" rows="3"></textarea>
+
+        <label for="foto">Upload de foto:</label>
+        <input type="file" id="foto" name="foto">
+
+        <input type="submit" value="Enviar">
+    </form>
+
+</body>
+</html>
